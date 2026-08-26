@@ -1,37 +1,45 @@
 export interface ServiceItem {
   id: string;
-  title: string;
+  titleKey: string;
   category: 'web' | 'mobile' | 'ai' | 'bot';
   price: string;
-  description: string;
-  features: string[];
+  descKey: string;
+  featuresKeys: string[];
   popular?: boolean;
 }
 
 export const servicesData: ServiceItem[] = [
   {
     id: 'web-app',
-    title: 'Full-Stack Web App',
+    titleKey: 'serviceWebTitle',
     category: 'web',
     price: '$350+',
-    description: 'Next.js 15, Supabase va Tailwind CSS asosida yaratilgan zamonaviy korporativ platforma.',
-    features: ['SEO Optimizatsiya', 'Admin Panel', 'Super Fast Loading', 'Responsive Design'],
+    descKey: 'serviceWebDesc',
+    featuresKeys: ['featWeb1', 'featWeb2', 'featWeb3', 'featWeb4'],
     popular: true,
   },
   {
+    id: 'mobile-app',
+    titleKey: 'serviceMobileTitle',
+    category: 'mobile',
+    price: '$300+',
+    descKey: 'serviceMobileDesc',
+    featuresKeys: ['featMob1', 'featMob2', 'featMob3', 'featMob4'],
+  },
+  {
     id: 'ai-integration',
-    title: 'AI Solutions & Bots',
+    titleKey: 'serviceAiTitle',
     category: 'ai',
     price: '$200+',
-    description: 'OpenAI/Claude API integratsiyasi va biznes jarayonlarini avtomatlashtiruvchi intellektual tizimlar.',
-    features: ['Custom Prompting', 'Telegram Bot UI', 'Database Sync', 'Auto-Reply Tizimi'],
+    descKey: 'serviceAiDesc',
+    featuresKeys: ['featAi1', 'featAi2', 'featAi3', 'featAi4'],
   },
   {
     id: 'telegram-automation',
-    title: 'Telegram Automation Hub',
+    titleKey: 'serviceBotTitle',
     category: 'bot',
     price: '$120+',
-    description: "Aiogram 3.x va PostgreSQL bilan ishlaydigan murakkab to'lov va CRM botlari.",
-    features: ['Click/Payme Integratsiya', 'User Analytics', 'Broadcasting Tizimi'],
+    descKey: 'serviceBotDesc',
+    featuresKeys: ['featBot1', 'featBot2', 'featBot3', 'featBot4'],
   },
 ];

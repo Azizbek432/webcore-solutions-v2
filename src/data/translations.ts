@@ -109,7 +109,22 @@ export const translations = {
         link: "https://t.me/Uz_MusicFinder_bot",
         github: "https://github.com/Azizbek432/Uz_MusicFinder_bot"
       }
-    ]
+    ],
+    serviceWebTitle: "Full-Stack Web App",
+    serviceWebDesc: "Next.js 15, Supabase va Tailwind CSS asosida yaratilgan zamonaviy korporativ platforma.",
+    featWeb1: "SEO Optimizatsiya", featWeb2: "Admin Panel", featWeb3: "Super Fast Loading", featWeb4: "Responsive Design",
+
+    serviceMobileTitle: "Mobil Ilovalar",
+    serviceMobileDesc: "React Native (Expo) yordamida iOS va Android platformalari uchun mo\"ljallangan zamonaviy mobil ilovalar.",
+    featMob1: "Cross-Platform (iOS/Android)", featMob2: "Push Notification", featMob3: "Offline Mode Support", featMob4: "Clean UI/UX Design",
+
+    serviceAiTitle: "AI Solutions & Bots",
+    serviceAiDesc: "OpenAI/Claude API integratsiyasi va biznes jarayonlarini avtomatlashtiruvchi intellektual tizimlar.",
+    featAi1: "Custom Prompting", featAi2: "Telegram Bot UI", featAi3: "Database Sync", featAi4: "Auto-Reply Tizimi",
+
+    serviceBotTitle: "Telegram Automation Hub",
+    serviceBotDesc: "Aiogram 3.x va PostgreSQL bilan ishlaydigan murakkab to'lov va CRM botlari.",
+    featBot1: "Click/Payme Integratsiya", featBot2: "User Analytics", featBot3: "Broadcasting Tizimi",
   },
   en: {
     navHome: "Home",
@@ -219,7 +234,22 @@ export const translations = {
         link: "https://t.me/Uz_MusicFinder_bot",
         github: "https://github.com/Azizbek432/Uz_MusicFinder_bot"
       }
-    ]
+    ],
+    serviceWebTitle: "Full-Stack Web App",
+    serviceWebDesc: "Modern corporate platform built with Next.js 15, Supabase, and Tailwind CSS.",
+    featWeb1: "SEO Optimization", featWeb2: "Admin Panel", featWeb3: "Super Fast Loading", featWeb4: "Responsive Design",
+
+    serviceMobileTitle: "Mobile Applications",
+    serviceMobileDesc: "Modern cross-platform mobile apps for iOS and Android built with React Native (Expo).",
+    featMob1: "Cross-Platform (iOS/Android)", featMob2: "Push Notifications", featMob3: "Offline Mode Support", featMob4: "Clean UI/UX Design",
+
+    serviceAiTitle: "AI Solutions & Bots",
+    serviceAiDesc: "OpenAI/Claude API integration and intelligent systems automating business processes.",
+    featAi1: "Custom Prompting", featAi2: "Telegram Bot UI", featAi3: "Database Sync", featAi4: "Auto-Reply System",
+
+    serviceBotTitle: "Telegram Automation Hub",
+    serviceBotDesc: "Complex payment and CRM bots built with Aiogram 3.x and PostgreSQL.",
+    featBot1: "Click/Payme Integration", featBot2: "User Analytics", featBot3: "Broadcasting System",
   },
   ru: {
     navHome: "Главная",
@@ -329,6 +359,21 @@ export const translations = {
         link: "https://t.me/Uz_MusicFinder_bot",
         github: "https://github.com/Azizbek432/Uz_MusicFinder_bot"
       }
-    ]
+    ],
+    serviceWebTitle: "Full-Stack Веб-приложение",
+    serviceWebDesc: "Современная корпоративная платформа на основе Next.js 15, Supabase и Tailwind CSS.",
+    featWeb1: "SEO Оптимизация", featWeb2: "Админ панель", featWeb3: "Сверхбыстрая загрузка", featWeb4: "Адаптивный дизайн",
+
+    serviceMobileTitle: "Мобильные приложения",
+    serviceMobileDesc: "Современные мобильные приложения для iOS и Android на React Native (Expo).",
+    featMob1: "Кроссплатформенность", featMob2: "Push-уведомления", featMob3: "Поддержка офлайн-режима", featMob4: "Чистый UI/UX дизайн",
+
+    serviceAiTitle: "AI Решения и Боты",
+    serviceAiDesc: "Интеграция OpenAI/Claude API и интеллектуальные системы для автоматизации бизнеса.",
+    featAi1: "Кастомные промпты", featAi2: "Telegram Bot UI", featAi3: "Синхронизация БД", featAi4: "Система автоответов",
+
+    serviceBotTitle: "Telegram Automation Hub",
+    serviceBotDesc: "Сложные платежные и CRM боты на Aiogram 3.x и PostgreSQL.",
+    featBot1: "Интеграция Click/Payme", featBot2: "Аналитика пользователей", featBot3: "Рассылка сообщений",
   }
 };

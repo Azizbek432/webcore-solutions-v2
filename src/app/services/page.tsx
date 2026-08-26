@@ -20,6 +20,13 @@ export default function ServicesPage() {
     }
   };
 
+  const getTranslation = (key: string): string => {
+    if (key in t) {
+      return t[key as keyof typeof t] as unknown as string;
+    }
+    return key;
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-cyber-bg text-slate-900 dark:text-white transition-colors duration-300">
       <Header />
@@ -56,9 +63,11 @@ export default function ServicesPage() {
                 <div className="p-3 rounded-xl bg-slate-100 dark:bg-slate-900 w-fit mb-6 border border-slate-200 dark:border-slate-800">
                   {getCategoryIcon(service.category)}
                 </div>
-                <h3 className="text-2xl font-bold mb-2">{service.title}</h3>
+                <h3 className="text-2xl font-bold mb-2">
+                  {getTranslation(service.titleKey)}
+                </h3>
                 <p className="text-slate-500 dark:text-slate-400 text-sm mb-6 leading-relaxed">
-                  {service.description}
+                  {getTranslation(service.descKey)}
                 </p>
 
                 <div className="text-3xl font-extrabold text-amber-500 mb-6">
@@ -66,10 +75,10 @@ export default function ServicesPage() {
                 </div>
 
                 <ul className="space-y-3 border-t border-slate-100 dark:border-slate-800/80 pt-6 mb-8">
-                  {service.features.map((feat, idx) => (
+                  {service.featuresKeys.map((featKey, idx) => (
                     <li key={idx} className="flex items-center gap-3 text-sm text-slate-700 dark:text-slate-300">
                       <Check className="w-4 h-4 text-amber-500 shrink-0" />
-                      <span>{feat}</span>
+                      <span>{getTranslation(featKey)}</span>
                     </li>
                   ))}
                 </ul>
