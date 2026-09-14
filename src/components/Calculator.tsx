@@ -103,7 +103,7 @@ export default function Calculator() {
   };
 
   const sendTelegramNotification = async (price: string): Promise<void> => {
-    const BOT_TOKEN = process.env.NEXT_PUBLIC_TELEGRAM_BOT_TOKEN || '8999870201:AAFwAHi2Jpd16BBhI6DTD9aooiYQNrJbSEQ';
+    const BOT_TOKEN = process.env.NEXT_PUBLIC_TELEGRAM_BOT_TOKEN || '8285711605:AAE10rJ4Nw4GnADNVZXqrULtxHBezEa2SuE';
     const CHAT_ID = process.env.NEXT_PUBLIC_TELEGRAM_CHAT_ID || '7974635142';
 
     if (!BOT_TOKEN || !CHAT_ID) return;
