@@ -33,13 +33,13 @@ export default function Home() {
 
           <div className="flex flex-wrap justify-center gap-2.5 mb-10 text-xs sm:text-sm font-semibold">
             <span className="px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 shadow-sm">
-              Landing <strong className="text-amber-500">$50 dan</strong>
+              Landing <strong className="text-amber-500">$50</strong>
             </span>
             <span className="px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 shadow-sm">
-              Bot <strong className="text-amber-500">$60 dan</strong>
+              Bot <strong className="text-amber-500">$60</strong>
             </span>
             <span className="px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 shadow-sm">
-              Sayt <strong className="text-amber-500">$140 dan</strong>
+              Sayt <strong className="text-amber-500">$140</strong>
             </span>
           </div>
 
